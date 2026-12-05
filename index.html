@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<!--
+  PORTFÓLIO - Richardson Salgado (v18)
+  Arquivos: index.html (estrutura), style.css (cores e estilos), script.js (celular 3D + conversa + botão do WhatsApp), animacoes.js (rolagem + efeito de digitação).
+  Abre direto no navegador (file://) e funciona publicado. Sem build, sem framework. Fontes: Google Fonts (Space Grotesk + Inter).
+  Para trocar o tema de cores: edite o bloco ":root" no começo do style.css.
+-->
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Richardson Salgado | Sites, agentes de IA e sistemas que vendem</title>
+<meta name="description" content="Crio sites, sistemas e agentes de IA para empresas que querem atrair mais clientes e construir autoridade online.">
+<meta name="theme-color" content="#040a11">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=17">
+</head>
+<body>
+<div id="top" class="page">
+
+  <!-- MENU -->
+  <header class="cab">
+    <div class="cab-in">
+      <a href="#top" class="logo">&lt;Richardson Salgado<b>/</b>&gt;</a>
+      <nav class="menu" aria-label="Menu principal">
+        <div class="menu-links">
+          <a href="#servicos">Serviços</a>
+          <a href="#processo">Processo</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#duvidas">Dúvidas</a>
+        </div>
+        <a href="https://wa.me/5582981018093?text=Oi!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais." target="_blank" rel="noopener" class="btn btn-primary">Fale comigo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid">
+      <div>
+        <div class="badge"><i></i> Presença digital que gera autoridade</div>
+        <h1 class="h1">Seu negócio cresce quando o digital <span class="grad-text">trabalha por você.</span></h1>
+        <!-- Efeito de digitação (animacoes.js). Para mudar as palavras: edite data-words, separadas por | -->
+        <p class="type-line" aria-live="off">Você merece ter mais <span class="type-words" id="type-words" data-words="autoridade|oportunidade|credibilidade|novos clientes">credibilidade.</span><span class="type-caret" aria-hidden="true"></span></p>
+        <p class="hero-text">Crio sites, sistemas e agentes de IA para empresas que querem atrair mais clientes e construir autoridade online, sem precisar entender nada de tecnologia.</p>
+        <div class="hero-btns">
+          <a href="https://wa.me/5582981018093?text=Oi!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais." target="_blank" rel="noopener" class="btn btn-primary"><svg width="19" height="19" viewBox="0 0 24 24" fill="#03211e" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.85 9.85 0 001.599 5.283l-1 3.652 3.891-1.634zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/></svg> Fale comigo</a>
+          <a href="#servicos" class="btn btn-ghost">Ver serviços</a>
+        </div>
+        <div class="hero-checks">
+          <div><span>✓</span> Entrega em dias, não meses</div>
+          <div><span>✓</span> Você fala direto comigo</div>
+          <div><span>✓</span> Feito pro seu negócio</div>
+        </div>
+      </div>
+
+      <!-- celular 3D com conversa de WhatsApp animada (script.js) -->
+      <div class="phone-stage" id="phone-stage">
+        <div class="phone-glow"></div>
+        <div class="phone-float">
+          <div class="phone-3d" id="phone-3d">
+            <!-- espessura do aparelho: camadas empilhadas em profundidade -->
+            <div class="phone-slab"></div><div class="phone-slab"></div><div class="phone-slab"></div>
+            <div class="phone-slab"></div><div class="phone-slab"></div><div class="phone-slab"></div>
+            <div class="phone-slab phone-back"></div>
+            <span class="phone-btn phone-btn-vol1"></span><span class="phone-btn phone-btn-vol2"></span><span class="phone-btn phone-btn-power"></span>
+            <!-- frente do aparelho -->
+            <div class="phone-face">
+              <div class="phone-screen">
+                <div class="chat-header">
+                  <div class="chat-avatar">S</div>
+                  <div class="chat-title">
+                    <div class="chat-name">Seu Atendimento</div>
+                    <div class="chat-status" id="chat-status">online agora</div>
+                  </div>
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="#cfe9e3"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24 11.4 11.4 0 003.57.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.4 11.4 0 00.57 3.57 1 1 0 01-.25 1.02l-2.2 2.2z"/></svg>
+                </div>
+                <div class="chat-body" id="chat-body"></div>
+                <div class="chat-input-bar">
+                  <div class="chat-input" id="chat-input"><span class="chat-placeholder" id="chat-input-text">Mensagem</span></div>
+                  <div class="chat-send" id="chat-send"><svg width="18" height="18" viewBox="0 0 24 24" fill="#fff"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg></div>
+                </div>
+              </div>
+              <div class="phone-notch"></div>
+              <div class="phone-glare"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPARATIVO: SEM x COM SITE PROFISSIONAL -->
+  <section class="cmp">
+    <div class="wrap">
+      <div class="cmp-head">
+        <span class="tag">A diferença</span>
+        <h2 class="h2">Quem procura você hoje encontra o quê?</h2>
+        <p class="lead">Um site bem desenvolvido não faz milagres, mas organiza sua presença e abre caminho para novos contatos.</p>
+      </div>
+      <div class="cmp-grid">
+        <div class="cmp-card">
+          <h3>Sem site profissional</h3>
+          <div class="rows">
+            <div class="row"><span class="ic">✕</span><p>Sem clareza se o site gera demanda para o negócio.</p></div>
+            <div class="row"><span class="ic">✕</span><p>Dependência exclusiva das redes sociais.</p></div>
+            <div class="row"><span class="ic">✕</span><p>Mensagens no WhatsApp ficam horas sem resposta e a venda esfria.</p></div>
+            <div class="row"><span class="ic">✕</span><p>Menor controle sobre a apresentação da marca.</p></div>
+            <div class="row"><span class="ic">✕</span><p>Agenda, cadastro e pedidos no caderno ou espalhados em grupos e planilhas.</p></div>
+            <div class="row"><span class="ic">✕</span><p>Oportunidades perdidas por falta de informação.</p></div>
+          </div>
+        </div>
+        <div class="cmp-card good">
+          <span class="cmp-flag">Recomendado</span>
+          <h3>Com site profissional</h3>
+          <div class="rows">
+            <div class="row"><span class="ic">✓</span><p>Uma página que gera demanda e vendas para o negócio.</p></div>
+            <div class="row"><span class="ic">✓</span><p>Presença digital própria e estruturada, pronta para crescer com o negócio.</p></div>
+            <div class="row"><span class="ic">✓</span><p>Atendimento que responde na hora, dia e noite, sem deixar a venda escapar.</p></div>
+            <div class="row"><span class="ic">✓</span><p>Serviços e produtos bem apresentados, com navegação fluida no celular e no computador.</p></div>
+            <div class="row"><span class="ic">✓</span><p>Maior credibilidade para a marca.</p></div>
+            <div class="row"><span class="ic">✓</span><p>Caminho claro para o cliente entrar em contato.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section id="servicos" class="serv">
+    <div class="wrap">
+      <span class="tag">O que eu faço por você</span>
+      <h2 class="h2">Três formas de trazer mais resultado pro seu negócio!</h2>
+      <div class="svc-grid">
+        <div class="svc">
+          <div class="svc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></svg></div>
+          <h3>Site ou página que vende</h3>
+          <p>Um endereço profissional que aparece no Google e leva quem te acha direto pro seu WhatsApp, pronto pra fechar.</p>
+        </div>
+        <div class="svc">
+          <div class="svc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-9 8.5 8.5 8.5 0 01-3.9-.9L3 21l1.9-4.1A8.38 8.38 0 013.5 11 8.5 8.5 0 0112 3a8.5 8.5 0 019 8.5z"/></svg></div>
+          <h3>Agente no WhatsApp</h3>
+          <p>Responde seu cliente na hora, dia e noite, tira dúvidas e agenda por você. Nenhuma venda perdida por demora.</p>
+        </div>
+        <div class="svc">
+          <div class="svc-ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <h3>Sistema sob medida</h3>
+          <p>Agenda, cadastro e controle do seu jeito, num só lugar. Chega de anotar tudo no caderno e perder informação.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESSO (metodologia) -->
+  <section id="processo" class="proc">
+    <div class="wrap">
+      <div class="proc-head">
+        <span class="tag">Metodologia</span>
+        <h2 class="h2">Nada de modelo genérico. <span class="grad-text">Método.</span></h2>
+        <p class="lead">Cada projeto é desenvolvido a partir das necessidades específicas do seu negócio.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><span class="step-n">1</span></div>
+          <h3>Diagnóstico e briefing</h3>
+          <p>Entendimento do negócio, público-alvo, objetivos e necessidades.</p>
+        </div>
+        <div class="step">
+          <div class="step-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg><span class="step-n">2</span></div>
+          <h3>Planejamento estratégico</h3>
+          <p>Estrutura, hierarquia das informações e jornada do visitante.</p>
+        </div>
+        <div class="step">
+          <div class="step-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r="1"/><circle cx="17.5" cy="10.5" r="1"/><circle cx="8.5" cy="7.5" r="1"/><circle cx="6.5" cy="12.5" r="1"/><path d="M12 22a10 10 0 110-20c5.5 0 10 3.6 10 8 0 3-2.5 4-5 4h-2a2 2 0 00-1 3.7c.7.5.5 2.3-2 4.3z"/></svg><span class="step-n">3</span></div>
+          <h3>Design e experiência</h3>
+          <p>Interface alinhada à identidade da marca, com foco em usabilidade.</p>
+        </div>
+        <div class="step">
+          <div class="step-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span class="step-n">4</span></div>
+          <h3>Desenvolvimento e otimização</h3>
+          <p>Implementação, responsividade, desempenho e boas práticas de código.</p>
+        </div>
+        <div class="step">
+          <div class="step-ic"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#53ecdc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><span class="step-n">5</span></div>
+          <h3>Testes e publicação</h3>
+          <p>Verificação em vários dispositivos, revisão final e site no ar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUEM SOU -->
+  <section id="sobre" class="sobre">
+    <div class="wrap about-grid">
+      <div class="photo-wrap">
+        <div class="photo"><img src="./foto-semfundo.png" alt="Richardson Salgado, de terno com gravata turquesa" width="1200" height="1311" loading="lazy"></div>
+      </div>
+      <div class="about-text">
+        <span class="tag">Quem sou</span>
+        <h2 class="h2">Sou o Richardson, de Lagoa da Canoa.</h2>
+        <p>Comecei a trabalhar com tecnologia por um motivo simples: ajudar dono de negócio a vender mais e perder menos tempo com tarefa manual. Não gosto de complicar.</p>
+        <p>Meu trabalho é resolver um problema concreto do seu negócio e deixar a parte técnica comigo.</p>
+        <div class="about-btns">
+          <a href="https://wa.me/5582981018093?text=Oi!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais." target="_blank" rel="noopener" class="btn btn-primary"><svg width="18" height="18" viewBox="0 0 24 24" fill="#03211e" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.85 9.85 0 001.599 5.283l-1 3.652 3.891-1.634zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/></svg> Conversar comigo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAIXA "VAMOS CONVERSAR" -->
+  <section class="cta">
+    <div class="cta-in">
+      <h2 class="cta-big">Vamos conversar sobre como usar tecnologia pra vender mais <span class="grad-text">sem mais esforço?</span></h2>
+      <p>Me chama no WhatsApp. A conversa é rápida, sem compromisso, e você já sai com um caminho claro do que dá pra melhorar.</p>
+      <a href="https://wa.me/5582981018093?text=Oi!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais." target="_blank" rel="noopener" class="btn btn-primary"><svg width="20" height="20" viewBox="0 0 24 24" fill="#03211e" aria-hidden="true"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.85 9.85 0 001.599 5.283l-1 3.652 3.891-1.634zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.149-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.71.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.29.173-1.414z"/></svg> Falar comigo no WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- DÚVIDAS -->
+  <section id="duvidas" class="faq">
+    <div class="wrap">
+      <div class="faq-head">
+        <span class="tag">Dúvidas</span>
+        <h2 class="h2">Perguntas frequentes</h2>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item"><summary>Preciso entender de tecnologia para ter um site?</summary><p>Não. Eu cuido de toda a parte técnica e explico cada etapa de forma simples. Você só precisa me contar sobre o seu negócio.</p></details>
+        <details class="faq-item"><summary>Quanto custa desenvolver um site?</summary><p>O valor depende do tipo de site, da quantidade de páginas e das funcionalidades. Após entender sua necessidade, envio um orçamento claro e sem surpresas.</p></details>
+        <details class="faq-item"><summary>Quanto tempo demora para ficar pronto?</summary><p>Depende do escopo. Landing pages costumam ser mais rápidas que sites com várias páginas. O prazo é definido junto com o orçamento.</p></details>
+        <details class="faq-item"><summary>O site funciona em celulares?</summary><p>Sim. Todo site é desenvolvido para funcionar bem em celulares, tablets e computadores.</p></details>
+        <details class="faq-item"><summary>Posso atualizar as informações do meu site?</summary><p>Sim. Conforme o projeto, você pode solicitar atualizações ou contar com uma estrutura que facilite as alterações. Isso é combinado no orçamento.</p></details>
+        <details class="faq-item"><summary>Meu site poderá aparecer no Google?</summary><p>O site é construído com boas práticas de SEO básico, o que ajuda o Google a entendê-lo. O posicionamento depende de vários fatores, por isso não prometo primeira página.</p></details>
+        <details class="faq-item"><summary>Você oferece suporte após a entrega?</summary><p>Sim. Após a entrega, fico disponível para tirar dúvidas e ajustar detalhes. Condições de suporte contínuo são definidas no orçamento.</p></details>
+        <details class="faq-item"><summary>Como funciona o processo de contratação?</summary><p>Você me chama no WhatsApp, conversamos sobre o projeto, envio o orçamento e, com tudo aprovado, começamos o desenvolvimento.</p></details>
+        <details class="faq-item"><summary>Preciso pagar mensalidade para ter um site?</summary><p>Existem custos de domínio e hospedagem, que mantêm o site no ar. Explico cada um com transparência antes de começar.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- RODAPÉ -->
+  <footer class="rod">
+    <div class="rod-in">
+      <div class="rod-brand">
+        <div class="rod-logo">&lt;Richardson Salgado<b>/</b>&gt;</div>
+        <p>Sites, agentes de WhatsApp e sistemas sob medida para negócios de Todo Brasil.</p>
+      </div>
+      <div class="rod-cols">
+        <div class="rod-col">
+          <h4>Contato</h4>
+          <a href="https://wa.me/5582981018093?text=Oi!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20saber%20mais." target="_blank" rel="noopener">WhatsApp</a>
+          <a id="email-link" href="mailto:richardson.ufs@gmail.com?subject=Contato%20pelo%20portf%C3%B3lio&body=Ol%C3%A1%2C%20Richardson!%20Vi%20o%20seu%20portf%C3%B3lio%20e%20queria%20conversar.">E-Mail</a>
+          <a href="https://github.com/UmbertoSalgado" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://instagram.com/umberto.salgado.dev" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <div class="rod-col">
+          <h4>Onde atuo</h4>
+          <span>Lagoa da Canoa</span>
+        </div>
+      </div>
+    </div>
+    <div class="rod-bottom"><div>© Richardson Salgado. Feito pra vender mais no digital.</div></div>
+  </footer>
+</div>
+<script src="script.js?v=17"></script>
+<script src="animacoes.js?v=17"></script>
+</body>
+</html>
